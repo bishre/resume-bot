@@ -1,0 +1,14 @@
+[project]
+name = "resume-bot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.14"
+dependencies = [
+    "fastapi>=0.165.1",
+    "numpy>=2.5.5",
+    "openai>=3.62.2",
+    "pypdf>=7.2.0",
+    "python-dotenv>=1.2.4",
+    "uvicorn>=0.55.0",
+]

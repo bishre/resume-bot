@@ -1,0 +1,51 @@
+.messages {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+}
+
+.chat-list {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  overflow-y: auto;
+  padding: 2rem;
+}
+
+.chat-list p:first-child {
+  margin-top: auto;
+}
+
+.user, .bot {
+  padding: 8px 12px;
+  margin: 8px 0;
+  border-radius: 12px;
+  text-transform: capitalize;
+  color: black;
+}
+
+.user {
+  align-self: flex-end;
+  background-color: lightblue;
+}
+
+.bot {
+  align-self: flex-start;
+  background-color: lightgrey;
+}
+
+.chat-form {
+  display: flex;
+  padding: 1rem 2rem;
+  gap: 1rem
+}
+
+.chat-input, .chat-submit {
+  padding: 8px;
+  border: 1px solid lightgray;
+  border-radius: 12px;
+}
+
+.chat-input {
+  flex: 1;
+}
